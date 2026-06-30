@@ -1,0 +1,12 @@
+2026-06-30 14:38:30,254 - INFO - ETL Pipeline started.
+2026-06-30 14:38:30,254 - INFO - Starting extraction and transformation.
+2026-06-30 14:38:30,259 - INFO - Snowflake Connector for Python Version: 4.6.0, Python Version: 3.13.11, Platform: Windows-11-10.0.26200-SP0
+2026-06-30 14:38:30,260 - INFO - Connecting to GLOBAL Snowflake domain
+2026-06-30 14:38:38,320 - INFO - Snowflake Connector for Python Version: 4.6.0, Python Version: 3.13.11, Platform: Windows-11-10.0.26200-SP0
+2026-06-30 14:38:38,321 - INFO - Connecting to GLOBAL Snowflake domain
+2026-06-30 14:38:47,930 - INFO - Transformation complete. 43991 records processed.
+2026-06-30 14:38:47,938 - INFO - Starting load to Snowflake.
+2026-06-30 14:38:47,941 - INFO - Snowflake Connector for Python Version: 4.6.0, Python Version: 3.13.11, Platform: Windows-11-10.0.26200-SP0
+2026-06-30 14:38:47,942 - INFO - Connecting to GLOBAL Snowflake domain
+2026-06-30 14:39:00,729 - INFO - Load completed successfully.
+2026-06-30 14:39:00,729 - INFO - ETL Pipeline completed successfully in 30.475393 seconds.
